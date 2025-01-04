@@ -19,4 +19,4 @@ Frontend gets data by accessing backend REST API
 ## Containerization
 All apps have dockerfiles provided, creating the possibility of simple building and deployment
 
-![Architecture design diagram](https://github.com/amosproj/amos2024ws02-backup-metadata-analyzer/blob/main/Documentation/AMOS%20%232%20WebApp%20Architecture%20Diagram%20V02.jpg?raw=true)
+![AMOS #2 WebApp Architecture Diagram V04](https://github.com/user-attachments/assets/f8fcd661-91ac-4cba-bc7a-a5cbb824b50f)

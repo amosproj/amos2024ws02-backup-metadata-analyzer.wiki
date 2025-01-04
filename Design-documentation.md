@@ -13,8 +13,8 @@ All these modules are combined into a NX monorepo.
 * Backend Database containing the processed output
 
 ## Communication
-Analyzing and backend modules provide REST APIS
-Frontend gets data by accessing backend REST API
+- Analyzing and backend modules provide REST APIS
+- Frontend gets data by accessing backend REST API
 
 ## Containerization
 All apps have dockerfiles provided, creating the possibility of simple building and deployment

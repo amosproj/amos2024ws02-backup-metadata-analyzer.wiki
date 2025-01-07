@@ -74,6 +74,10 @@ cd ./apps/analyzer/metadata_analyzer ; poetry install
 - `npm run py` : run python app
 - `npm run all`: run backend, frontend and python module
 
+#### Starting the databases alongside:
+
+- `docker compose --env-file .env.docker up analyzerDatabase backendDatabase`
+
 ### Generating database migrations:
 
 - the entity files need to be annotated with `@Entity(<table-name>)`

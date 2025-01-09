@@ -35,14 +35,21 @@ Software architecture description
    docker volume rm amos2024ws02-backup-metadata-analyzer_mono-node-modules
    ```
 
-6. **Build and start Docker container**:
+6. **Build Docker container**:
 
    ```bash
-    docker compose --env-file .env.docker up --build
+    docker compose --env-file .env.docker build --no-cache
 
    ```
 
-7. **Stop Docker Container**:
+7. **Start Docker container**:
+
+   ```bash
+    docker compose --env-file .env.docker up
+
+   ```
+
+8. **Stop Docker Container**:
    ```bash
     docker compose --env-file .env.docker down
    ```
